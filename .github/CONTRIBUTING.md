@@ -10,7 +10,7 @@ Please feel free to:
 1. Create a bug report or feature request in OpenMS Documentation, [here](https://github.com/OpenMS/OpenMS-docs/issues).
 2. Create a pull request in [OpenMS Documentation](https://github.com/OpenMS/OpenMS-docs) with the change you're proposing.
 
-For any questions, drop us a ping in [OpenMS Gitter](https://gitter.im/OpenMS/OpenMS).
+For quick questions, find the current Discord link on the [OpenMS contribution page](https://openms.de/contribute/).
 
 ## Create a Pull Request(PR)
 
